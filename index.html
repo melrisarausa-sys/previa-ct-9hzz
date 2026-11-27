@@ -482,6 +482,14 @@ section.sec.final[id]{padding-bottom:0}
   .sec-head{margin-bottom:36px}
 }
 /* psicoterapia no computador: foto e texto com a mesma altura */
+/* bloco final no celular: botão embaixo da foto */
+.final .acts-m{display:none}
+@media (max-width:900px){
+  .final .final-txt .acts{display:none}
+  .final .final-grid{gap:32px}
+  .final .final-txt p{margin-bottom:0}
+  .final .acts-m{display:flex;justify-content:center;padding-bottom:56px}
+}
 @media (min-width:901px){
   /* Clube Sophia: foto e texto proporcionais, botão no centro do texto */
   .pbox.clube{grid-template-columns:clamp(320px,38%,400px) minmax(0,1fr)}
@@ -836,6 +844,9 @@ footer,footer p,.foot address{color:var(--cream)}
     <div class="final-photo">
       <img src="images/foto-final.webp" width="900" height="1654" alt="Psicóloga Crislaine Trindade com um livro aberto e uma xícara nas mãos" loading="lazy" decoding="async">
     </div>
+    <div class="acts-m">
+      <a class="btn btn-gold" href="https://wa.me/5542999960022?text=Ol%C3%A1%2C%20Crislaine%21%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" rel="noopener">Falar comigo no WhatsApp</a>
+    </div>
   </div>
 </section>
 
@@ -852,6 +863,7 @@ footer,footer p,.foot address{color:var(--cream)}
         <h4>Contato</h4>
         <a href="https://wa.me/5542999960022?text=Ol%C3%A1%2C%20Crislaine%21%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" rel="noopener">WhatsApp (42) 99996-0022</a>
         <a href="https://www.instagram.com/psicologacrislainetrindade/" target="_blank" rel="noopener">@psicologacrislainetrindade</a>
+        <a href="https://www.instagram.com/clubesophiaoficial/" target="_blank" rel="noopener">Clube Sophia: @clubesophiaoficial</a>
         <a href="mailto:crislaineasantostrindade@gmail.com">crislaineasantostrindade@gmail.com</a>
       </div>
       <div>
